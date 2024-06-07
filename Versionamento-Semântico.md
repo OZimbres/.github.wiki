@@ -2,8 +2,6 @@ Commits deverão seguir a convenção de mensagens semânticas "[Conventional Co
 
 ## SINTAXE
 
->#### MENSAGEM DE COMMIT
-
 ```
 [<tipo>][<escopo opcional>] <descrição resumida>
 
