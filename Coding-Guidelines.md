@@ -16,8 +16,8 @@ Este documento define os padrões de codificação para todos os projetos. O obj
         - [Variáveis Temporárias (`temp`)](#variáveis-temporárias-(temp))
         - [Objetos (`o`)](#objetos-(o))
         - [Parâmetros (`p`)](#parãmetros-(p))
-        - [Listas (`cList`)](#listas-(clist))
         - [Arrays (`cArray`)](#arrays-(carray))
+        - [Listas (`cList`)](#listas-(clist))
         - [Maps (`cMap`)](#maps-(cmap))
         - [Sets (`cSet`)](#sets-(cset))
 
@@ -52,24 +52,37 @@ Prefixar parâmetros com `p` ajuda a diferenciar parâmetros de método de vari�
 public void metodoExemplo (String pExemplo) {}
 ```
 
+### Arrays (`cArray`)
+
+Similar às listas, prefixar arrays com "cArray" deixa claro que a variável é um tipo de coleção, especificamente um array. O "c" significa "Coleção".
+
+```Java
+Exemplo[] cArrayExemplo = new Exemplo[10];
+```
+
 ### Listas (`cList`)
 
 Usar "cList" ao invés de apenas "l" garante que o prefixo seja descritivo e não ambíguo. O "c" significa "Coleção", deixando claro que a variável é um tipo de coleção, especificamente uma lista. Isso evita confusão com outras variáveis de uma única letra e mantém consistência com outros tipos de coleção.
 
 ```Java
+List<Exemplo> cListExemplo = new ArrayList<>();
 ```
-
-### Arrays (`cArray`)
-
-Similar às listas, prefixar arrays com "cArray" deixa claro que a variável é um tipo de coleção, especificamente um array. O "c" significa "Coleção".
 
 ### Maps (`cMap`)
 
 Prefixar maps com "cMap" indica que a variável é um tipo de coleção, especificamente um map. O "c" significa "Coleção".
 
+```Java
+Map<String, Exemplo> cMapExemplo = new HashMap<>();
+```
+
 ### Sets (`cSet`)
 
 Prefixar sets com "cSet" indica que a variável é um tipo de coleção, especificamente um set. O "c" significa "Coleção".
+
+```Java
+Set<Exemplo> cSetExemplo = new HashSet<>();
+```
 
 
 <p align="right"><a href="#readme-top">(back to top)</a></p>
