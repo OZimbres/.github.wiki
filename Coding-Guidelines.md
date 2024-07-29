@@ -13,7 +13,7 @@ Este documento define os padrões de codificação para todos os projetos. O obj
     - [Classes](#classes)
     - [Métodos](#métodos)
     - [Variáveis](#variáveis)
-        - [Variáveis Temporárias (`temp`)](#variáveis-temporárias-(temp))
+        - [Variáveis Temporárias (`temp`)](#variáveis-temporárias-temp)
         - [Objetos (`o`)](#objetos-o)
         - [Parâmetros (`p`)](#parâmetros-p)
         - [Arrays (`cArray`)](#arrays-carray)
