@@ -14,12 +14,12 @@ Este documento define os padrões de codificação para todos os projetos. O obj
     - [Métodos](#métodos)
     - [Variáveis](#variáveis)
         - [Variáveis Temporárias (`temp`)](#variáveis-temporárias-(temp))
-        - [Objetos (`o`)](#objetos-(o))
-        - [Parâmetros (`p`)](#parãmetros-(p))
-        - [Arrays (`cArray`)](#arrays-(carray))
-        - [Listas (`cList`)](#listas-(clist))
-        - [Maps (`cMap`)](#maps-(cmap))
-        - [Sets (`cSet`)](#sets-(cset))
+        - [Objetos (`o`)](#objetos-o)
+        - [Parâmetros (`p`)](#parãmetros-p)
+        - [Arrays (`cArray`)](#arrays-carray)
+        - [Listas (`cList`)](#listas-clist)
+        - [Maps (`cMap`)](#maps-cmap)
+        - [Sets (`cSet`)](#sets-cset)
 
 ---
 
@@ -31,7 +31,7 @@ Este documento define os padrões de codificação para todos os projetos. O obj
 
 ## Métodos
 
-## Váriáveis
+## Variáveis
 
 ### Variáveis Temporárias (`temp`)
 
