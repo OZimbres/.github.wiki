@@ -15,7 +15,7 @@ Este documento define os padrões de codificação para todos os projetos. O obj
     - [Variáveis](#variáveis)
         - [Variáveis Temporárias (`temp`)](#variáveis-temporárias-(temp))
         - [Objetos (`o`)](#objetos-o)
-        - [Parâmetros (`p`)](#parãmetros-p)
+        - [Parâmetros (`p`)](#parâmetros-p)
         - [Arrays (`cArray`)](#arrays-carray)
         - [Listas (`cList`)](#listas-clist)
         - [Maps (`cMap`)](#maps-cmap)
